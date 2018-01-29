@@ -1,3 +1,7 @@
+# API END POINT 
+
+***
+
 ### `users`
 + `GET    /api/users` => return the user information for the search feature purposes
 + `POST   /api/users` => sign up
@@ -31,3 +35,15 @@
 ### `follows`
 + `POST   /api/follows` => follows                      
 + `DELETE /api/follows/:id`=> unfollow
+
+
+***
+# FRONT END ROUTES
+
+***
+`/login`
+`/signup`
+`/hfeed/` => home feed
+`/user/userId`/ => User Profile
+`/image/imageId/edit` => edit image 
+`/image/imageId/show` => show the image
