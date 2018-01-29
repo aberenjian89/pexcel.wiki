@@ -11,6 +11,7 @@
 |updated_at|datetime|not null|
 
 
+
 ***
 ### images
 |column name| data type | details|
@@ -34,6 +35,9 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+user_id references users
+img_id references images
+
 ***
 ### comments
 |column name| data type | details|
@@ -45,7 +49,8 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-
+user_id references users
+img_id references images
 
 ***
 ### follows
