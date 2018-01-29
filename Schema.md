@@ -17,6 +17,7 @@
 |column name| data type | details|
 |---|---|---|
 |id|integer|not null, primary key|
+|author_id|integer|not null|
 |img_title|string|not null,indexed|
 |img_location|string|not null|
 |img_description|string|not null|
