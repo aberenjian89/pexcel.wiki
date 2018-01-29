@@ -41,9 +41,9 @@
 # FRONT END ROUTES
 
 ***
-`/login`
-`/signup`
-`/hfeed/` => home feed
-`/user/userId`/ => User Profile
-`/image/imageId/edit` => edit image 
-`/image/imageId/show` => show the image
++ `/login`
++ `/signup`
++ `/hfeed/` => home feed
++ `/user/userId`/ => User Profile
++ `/image/imageId/edit` => edit image 
++ `/image/imageId/show` => show the image
