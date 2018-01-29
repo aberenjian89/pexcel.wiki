@@ -20,7 +20,7 @@
 |author_id|integer|not null|
 |img_title|string|not null,indexed|
 |img_location|string|not null|
-|img_description|string|not null|
+|img_desc|string|not null|
 |date_taken|datetime|not null,indexed|
 |img_category|string|not null|
 |created_at|datetime|not null|
