@@ -35,8 +35,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-user_id references users
-img_id references images
+
 
 ***
 ### comments
@@ -49,8 +48,6 @@ img_id references images
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-user_id references users
-img_id references images
 
 ***
 ### follows
