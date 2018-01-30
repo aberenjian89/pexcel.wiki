@@ -7,7 +7,7 @@ Functional Component Hierarchy
 
 ***
 + `Navbar`
-  + `LoginButtonIdComponent , SignUpButtonComponet`
+  + `LoginButtonIdComponent , SignUpButtonComponent`
      + `state: session`
   + `Main Component` 
       + `Header Component`
