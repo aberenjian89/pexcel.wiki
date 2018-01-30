@@ -48,3 +48,4 @@
 + `/user/image/new` => Upload new image
 + `/image/imageId/edit` => Edit image 
 + `/image/imageId/show` => Show the image
++ `/search/key/results` => Search Result
