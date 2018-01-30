@@ -19,7 +19,7 @@ Functional Component Hierarchy
   + `signup Component`
  
 ***
-+`login`
++ `login`
  + `Session Component` 
       + `Login Component`
       + `Sign Up Component`
