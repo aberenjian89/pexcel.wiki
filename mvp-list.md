@@ -16,7 +16,7 @@ PEXCEL, a 500px clone, is social media application that all user can upload and 
 
 ### 5.  Follows (1 day)
 
-+ User can like the other user's photo
++ User can like other user's photo
 + Adequate styling
 + appropriate seeds to demonstrate the features
 
