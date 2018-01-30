@@ -1,4 +1,4 @@
-# API END POINT 
+# API ENDPOINT 
 
 ***
 
@@ -45,5 +45,6 @@
 + `/signup`
 + `/hfeed/` => home feed
 + `/user/userId`/ => User Profile
-+ `/image/imageId/edit` => edit image 
-+ `/image/imageId/show` => show the image
++ `/user/image/new` => Upload new image
++ `/image/imageId/edit` => Edit image 
++ `/image/imageId/show` => Show the image
