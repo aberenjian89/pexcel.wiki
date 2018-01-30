@@ -18,16 +18,16 @@ PEXCEL, a 500px clone, is social media application that all user can upload and 
 
 + User can like and follow the author
 + Adequate styling
-+ appropriate to demonstrate the features
++ appropriate seeds to demonstrate the features
 
 ### 6 . Home Feed (2 days)
 
 + User can view recent upload image
-+ appropriate to demonstrate the features
++ appropriate seeds to demonstrate the features
 + Like the image and Follow the image owner
 
 ### 7. Profile Page (2 days)
 
 + User can view his gallery and its own photos
-+ appropriate to demonstrate the features
++ appropriate seeds to demonstrate the features
 + Adequate styling
