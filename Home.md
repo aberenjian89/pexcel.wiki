@@ -2,7 +2,7 @@ Welcome to the pexcel wiki!
 
 # PEXCEL Proposal
 
-[PEXCEL Heroku]() (this link is not available yet)
+[PEXCEL Heroku]
 
 + [MVP List](mvp-list)
 + [Schema](schema)
